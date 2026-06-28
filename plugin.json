@@ -1,0 +1,11 @@
+{
+  "name": "Cartridges",
+  "author": "goingafk",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["storage", "library", "utility"],
+    "description": "Plug in an external SSD 'cartridge' and auto-launch the game on it.",
+    "image": "https://opengraph.githubassets.com/1/goingafk/deck-cartridges"
+  }
+}
