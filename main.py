@@ -54,7 +54,7 @@ class Plugin:
         Appid comes from the filename (most reliable); name from a regex over
         the file body. A manifest that doesn't parse is skipped, not fatal."""
         games = []
-        pattern = os.path.join(mount, "steamapps", "appmanifest_*.acf")
+        pattern = os.path.join(glob.escape(mount), "steamapps", "appmanifest_*.acf")
         for path in glob.glob(pattern):
             m = re.search(r"appmanifest_(\d+)\.acf$", os.path.basename(path))
             if not m:
