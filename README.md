@@ -98,6 +98,23 @@ have it).
 4. Quick Access menu (•••) → Decky plug icon → **Cartridges**. Plug in an SSD with
    a `cartridge.json` — it should toast and launch, panel open or closed.
 
+## Development
+
+[![CI](https://github.com/goingafk/deck-cartridges/actions/workflows/ci.yml/badge.svg)](https://github.com/goingafk/deck-cartridges/actions/workflows/ci.yml)
+
+The backend has unit tests that run on any machine with Python 3.11 or 3.12, no
+Steam Deck and nothing to install:
+
+```bash
+python -m unittest discover -s tests -t . -v
+```
+
+(Use `python3` if your system has no `python` command.)
+
+They cover reading, writing and deleting cartridges, finding drives, scanning
+for Steam games, the auto-launch setting and the watch loop. A fake `decky`
+module and temporary folders stand in for the Deck. The frontend isn't tested.
+
 ## If something doesn't fire
 
 - **Drive not detected** → SSH in, `ls -la /run/media/`, and add the real mount
